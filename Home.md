@@ -9,5 +9,5 @@ The online course will create an experiential learning environment that mixes th
 To request an application http://moc.digitalstorytellinglab.com  
 
 
-Interested in creating [meetup](https://github.com/sherlockIoT/prototypes/wiki/meetups)
+Interested in starting a Sherlock [meetup](https://github.com/sherlockIoT/prototypes/wiki/meetups)
 
