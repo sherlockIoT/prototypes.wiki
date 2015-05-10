@@ -4,5 +4,5 @@ Sherlock Holmes & the Internet of Things is an ongoing prototype developed and r
 
 The online course will create an experiential learning environment that mixes theory and practice to reimagine the world of Sherlock Holmes. Over 10 weeks, participants will engage in lectures, teamwork and project based learning that explores the future of storytelling. The course concludes, with a special live experience at Lincoln Center, during the New York Film Festival later this fall.
 
-To request an application click here. 
+To request an application click . 
 
